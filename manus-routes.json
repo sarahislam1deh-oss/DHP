@@ -1,0 +1,11 @@
+{
+  "routes": [
+    {"path": "/", "title": "Pata Bari — Home"},
+    {"path": "/archive.html", "title": "Leaf Archive"},
+    {"path": "/atlas.html", "title": "Habitat Atlas"},
+    {"path": "/pata-chino.html", "title": "Pata-Chino Quiz"},
+    {"path": "/brikkho-ai.html", "title": "Brikkho-AI Guide"},
+    {"path": "/heritage.html", "title": "Literary Heritage"},
+    {"path": "/about.html", "title": "About and Open Data"}
+  ]
+}
