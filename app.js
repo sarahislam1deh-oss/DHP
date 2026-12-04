@@ -1,5 +1,5 @@
 const IMAGE = {
-  hero: "/manus-storage/public/async-images/sG7d5gZHWwp2AfSU9moHGx/image-1.webp"
+  hero: "./assets/botanical-01.webp"
 };
 const navItems = [
   ["home", "/", "Home", "শুরু"],
@@ -384,11 +384,26 @@ function applyBanglaCopy() {
   setText(".footer-bottom span:last-child", "FAIR × CARE · উন্মুক্তভাবে নথিভুক্ত জীবন্ত আর্কাইভ");
 }
 
+function rewriteLocalPaths() {
+  const projectRoot = new URL("./", window.location.href);
+  document.querySelectorAll('[href^="/"], [src^="/"]').forEach(node => {
+    for (const attribute of ["href", "src"]) {
+      const value = node.getAttribute(attribute);
+      if (value && value.startsWith("/") && !value.startsWith("//")) {
+        const resolved = new URL(value.slice(1), projectRoot);
+        node.setAttribute(attribute, `${resolved.pathname}${resolved.search}${resolved.hash}`);
+      }
+    }
+  });
+}
+
 function render() {
   renderShell();
   renderPage();
+  rewriteLocalPaths();
 }
-fetch("/plants.json").then(response=>{if(!response.ok)throw new Error("Archive data unavailable");return response.json();}).then(data=>{plants=data;render();}).catch(()=>{
-  document.querySelector("#page-main").innerHTML = `<section class="wrap error-note"><div class="eyebrow">ARCHIVE NOTES</div><h1>We couldn’t open the plant index.</h1><p>Try refreshing this page. The plant data file is available at <a href="/plants.json">plants.json</a>.</p></section>`;
+fetch("./plants.json").then(response=>{if(!response.ok)throw new Error("Archive data unavailable");return response.json();}).then(data=>{plants=data;render();}).catch(()=>{
+  document.querySelector("#page-main").innerHTML = `<section class="wrap error-note"><div class="eyebrow">ARCHIVE NOTES</div><h1>We couldn’t open the plant index.</h1><p>Try refreshing this page. The plant data file is available at <a href="./plants.json">plants.json</a>.</p></section>`;
   renderShell();
+  rewriteLocalPaths();
 });
