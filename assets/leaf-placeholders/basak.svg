@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img">
+<rect width="800" height="600" fill="hsl(140 35% 92%)"/>
+<path d="M400 70C560 120 650 260 400 470 150 260 240 120 400 70Z" fill="hsl(140 45% 40%)"/>
+<path d="M400 90V470M400 200L330 150M400 260L320 210M400 320L330 280M400 200L470 150M400 260L480 210M400 320L470 280" stroke="hsl(140 50% 72%)" stroke-width="6" fill="none" stroke-linecap="round"/>
+<text x="400" y="520" font-family="Noto Sans Bengali,Nirmala UI,Kalpurush,sans-serif" text-anchor="middle" font-size="44" font-weight="700" fill="hsl(140 30% 20%)">বাসক</text><text x="400" y="555" font-family="Noto Sans Bengali,Nirmala UI,Kalpurush,sans-serif" text-anchor="middle" font-size="22" font-style="italic" fill="hsl(140 25% 28%)">Justicia adhatoda</text><text x="400" y="585" font-family="Noto Sans Bengali,Nirmala UI,Kalpurush,sans-serif" text-anchor="middle" font-size="14" fill="hsl(140 20% 38%)">Placeholder: add images/basak.jpg</text></svg>

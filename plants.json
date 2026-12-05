@@ -16,7 +16,10 @@
     "habitat": "Habitat assignments are not yet verified at species level.",
     "globalOccurrences": [],
     "source": "Islam et al. (2023), BDMediLeaves dataset; Yusuf et al. (2009), pending record-level verification.",
-    "status": "Prototype record — review pending"
+    "status": "Prototype record — review pending",
+    "imageType": "illustration",
+    "quizEligible": true,
+    "botanicalVerified": false
   },
   {
     "id": "tulsi",
@@ -35,7 +38,10 @@
     "habitat": "Habitat assignments are not yet verified at species level.",
     "globalOccurrences": [],
     "source": "Islam et al. (2023), BDMediLeaves dataset; Yusuf et al. (2009), pending record-level verification.",
-    "status": "Prototype record — review pending"
+    "status": "Prototype record — review pending",
+    "imageType": "illustration",
+    "quizEligible": true,
+    "botanicalVerified": false
   },
   {
     "id": "thankuni",
@@ -54,7 +60,10 @@
     "habitat": "Habitat assignments are not yet verified at species level.",
     "globalOccurrences": [],
     "source": "Islam et al. (2023), BDMediLeaves dataset; Yusuf et al. (2009), pending record-level verification.",
-    "status": "Prototype record — review pending"
+    "status": "Prototype record — review pending",
+    "imageType": "illustration",
+    "quizEligible": true,
+    "botanicalVerified": false
   },
   {
     "id": "pathorkuchi",
@@ -73,6 +82,345 @@
     "habitat": "Habitat assignments are not yet verified at species level.",
     "globalOccurrences": [],
     "source": "Tanim (2025), medicinal leaf dataset; Yusuf et al. (2009), pending record-level verification.",
-    "status": "Prototype record — review pending"
+    "status": "Prototype record — review pending",
+    "imageType": "illustration",
+    "quizEligible": true,
+    "botanicalVerified": false
+  },
+  {
+    "id": "basak",
+    "nameEn": "Malabar Nut",
+    "nameBn": "বাসক",
+    "latin": "Justicia adhatoda L.",
+    "family": "Acanthaceae",
+    "image": "./assets/leaf-placeholders/basak.svg",
+    "imageType": "placeholder",
+    "quizEligible": false,
+    "leafEn": "Leaves are ovate to elliptic-ovate, with entire margins and acuminate tips; the lower surface is finely hairy, while the upper surface is densely woolly when young and becomes mostly hairless except along the veins.",
+    "leafBn": "পাতা ডিম্বাকার থেকে উপবৃত্তাকার-ডিম্বাকার; কিনারা মসৃণ ও অগ্রভাগ ক্রমশ সরু। নিচের পৃষ্ঠে সূক্ষ্ম রোম থাকে; কচি পাতার ওপরের পৃষ্ঠ ঘন রোমশ, পরে শিরা ছাড়া অধিকাংশ অংশ মসৃণ হয়।",
+    "folkEn": "Species-level ethnobotanical and medicinal uses have not been verified for this record. No treatment advice is provided.",
+    "folkBn": "এই নথিতে প্রজাতি-নির্দিষ্ট লোকজ বা ঔষধি ব্যবহার যাচাই করা হয়নি। কোনো চিকিৎসা-পরামর্শ দেওয়া হচ্ছে না।",
+    "compounds": [],
+    "topics": [],
+    "preparation": "Not yet curated; no recipe is offered.",
+    "preparationBn": "এখনও সংকলিত নয়; কোনো প্রস্তুতি বা রেসিপি দেওয়া হচ্ছে না।",
+    "habitat": "Species-level habitat and distribution have not been verified.",
+    "habitatBn": "প্রজাতি-নির্দিষ্ট আবাস ও বিস্তৃতির তথ্য যাচাই করা হয়নি।",
+    "globalOccurrences": [],
+    "source": "Candidate label retained from the earlier uploaded project. Accepted name, family, and leaf morphology are cross-checked against the linked botanical references; medicinal claims were not imported.",
+    "sourceBn": "আগের আপলোড করা প্রকল্প থেকে প্রাথমিক নাম নেওয়া হয়েছে। গৃহীত বৈজ্ঞানিক নাম, পরিবার ও পাতার গঠন সংযুক্ত উদ্ভিদতাত্ত্বিক সূত্রে মিলিয়ে দেখা হয়েছে; ঔষধি দাবি নেওয়া হয়নি।",
+    "sources": [
+      {
+        "title": "Justicia adhatoda L. | Plants of the World Online | Kew Science",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50237-1",
+        "scope": "Accepted scientific name and family",
+        "scopeBn": "গৃহীত বৈজ্ঞানিক নাম ও উদ্ভিদ-পরিবার"
+      },
+      {
+        "title": "Justicia adhatoda in Flora of China @ efloras.org",
+        "url": "http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=220006995",
+        "scope": "Leaf morphology",
+        "scopeBn": "পাতার গঠন"
+      }
+    ],
+    "botanicalEvidence": "Kew lists Justicia adhatoda L. as an accepted name in Acanthaceae. Flora of China describes leaf shape, entire margins, acuminate tips, and surface hairs.",
+    "botanicalVerified": true,
+    "status": "Botanical name, family, and leaf traits sourced; ethnobotanical data pending",
+    "statusBn": "উদ্ভিদতাত্ত্বিক নাম, পরিবার ও পাতার বর্ণনায় সূত্র যুক্ত; লোকজ ব্যবহার যাচাই বাকি",
+    "labelProvenance": "Malabar Nut; original Bangla label: বাসক"
+  },
+  {
+    "id": "kalomegh",
+    "nameEn": "Green Chiretta / King of Bitters",
+    "nameBn": "কালমেঘ",
+    "latin": "Andrographis paniculata (Burm.f.) Wall. ex Nees",
+    "family": "Acanthaceae",
+    "image": "./assets/leaf-placeholders/kalomegh.svg",
+    "imageType": "placeholder",
+    "quizEligible": false,
+    "leafEn": "Leaves are ovate-lanceolate, lanceolate, or narrowly elliptic, 1.5–7 cm long and 1–2.5 cm wide.",
+    "leafBn": "পাতা ডিম্ব-ল্যান্সাকৃতি, ল্যান্সাকৃতি বা সরু উপবৃত্তাকার; সাধারণত ১.৫–৭ সেমি লম্বা ও ১–২.৫ সেমি চওড়া।",
+    "folkEn": "Species-level ethnobotanical and medicinal uses have not been verified for this record. No treatment advice is provided.",
+    "folkBn": "এই নথিতে প্রজাতি-নির্দিষ্ট লোকজ বা ঔষধি ব্যবহার যাচাই করা হয়নি। কোনো চিকিৎসা-পরামর্শ দেওয়া হচ্ছে না।",
+    "compounds": [],
+    "topics": [],
+    "preparation": "Not yet curated; no recipe is offered.",
+    "preparationBn": "এখনও সংকলিত নয়; কোনো প্রস্তুতি বা রেসিপি দেওয়া হচ্ছে না।",
+    "habitat": "Species-level habitat and distribution have not been verified.",
+    "habitatBn": "প্রজাতি-নির্দিষ্ট আবাস ও বিস্তৃতির তথ্য যাচাই করা হয়নি।",
+    "globalOccurrences": [],
+    "source": "Candidate label retained from the earlier uploaded project. Accepted name, family, and leaf morphology are cross-checked against the linked botanical references; medicinal claims were not imported.",
+    "sourceBn": "আগের আপলোড করা প্রকল্প থেকে প্রাথমিক নাম নেওয়া হয়েছে। গৃহীত বৈজ্ঞানিক নাম, পরিবার ও পাতার গঠন সংযুক্ত উদ্ভিদতাত্ত্বিক সূত্রে মিলিয়ে দেখা হয়েছে; ঔষধি দাবি নেওয়া হয়নি।",
+    "sources": [
+      {
+        "title": "Andrographis paniculata (Burm.f.) Wall. ex Nees | Plants of the World Online | Kew Science",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:45226-1",
+        "scope": "Accepted scientific name and family",
+        "scopeBn": "গৃহীত বৈজ্ঞানিক নাম ও উদ্ভিদ-পরিবার"
+      },
+      {
+        "title": "Andrographis paniculata (Burm.f.) Wall. ex Nees | NParks Flora & Fauna Web",
+        "url": "https://www.nparks.gov.sg/florafaunaweb/flora/1/6/1665",
+        "scope": "Leaf morphology",
+        "scopeBn": "পাতার গঠন"
+      }
+    ],
+    "botanicalEvidence": "Kew marks this name as accepted in Acanthaceae. Singapore NParks describes the leaf shapes and dimensions summarized here.",
+    "botanicalVerified": true,
+    "status": "Botanical name, family, and leaf traits sourced; ethnobotanical data pending",
+    "statusBn": "উদ্ভিদতাত্ত্বিক নাম, পরিবার ও পাতার বর্ণনায় সূত্র যুক্ত; লোকজ ব্যবহার যাচাই বাকি",
+    "labelProvenance": "Green Chiretta / King of Bitters; original Bangla label: কালমেঘ"
+  },
+  {
+    "id": "amloki",
+    "nameEn": "Indian Gooseberry / Amla",
+    "nameBn": "আমলকী",
+    "latin": "Phyllanthus emblica L.",
+    "family": "Phyllanthaceae",
+    "image": "./assets/leaf-placeholders/amloki.svg",
+    "imageType": "placeholder",
+    "quizEligible": false,
+    "leafEn": "Leaves are arranged in two ranks; the blades are oblong to linear-oblong, 8–23 × 1.5–6 mm, papery to leathery, paler beneath and green above, with narrowly rolled-under margins.",
+    "leafBn": "পাতাগুলো দুই সারিতে সাজানো; ফলক আয়তাকার থেকে সরু আয়তাকার, ৮–২৩ × ১.৫–৬ মিমি, কাগজের মতো থেকে চামড়ার মতো। ওপরের পৃষ্ঠ সবুজ, নিচের পৃষ্ঠ ফ্যাকাশে; কিনারা সরু হয়ে ভেতরের দিকে গোটানো।",
+    "folkEn": "Species-level ethnobotanical and medicinal uses have not been verified for this record. No treatment advice is provided.",
+    "folkBn": "এই নথিতে প্রজাতি-নির্দিষ্ট লোকজ বা ঔষধি ব্যবহার যাচাই করা হয়নি। কোনো চিকিৎসা-পরামর্শ দেওয়া হচ্ছে না।",
+    "compounds": [],
+    "topics": [],
+    "preparation": "Not yet curated; no recipe is offered.",
+    "preparationBn": "এখনও সংকলিত নয়; কোনো প্রস্তুতি বা রেসিপি দেওয়া হচ্ছে না।",
+    "habitat": "Species-level habitat and distribution have not been verified.",
+    "habitatBn": "প্রজাতি-নির্দিষ্ট আবাস ও বিস্তৃতির তথ্য যাচাই করা হয়নি।",
+    "globalOccurrences": [],
+    "source": "Candidate label retained from the earlier uploaded project. Accepted name, family, and leaf morphology are cross-checked against the linked botanical references; medicinal claims were not imported.",
+    "sourceBn": "আগের আপলোড করা প্রকল্প থেকে প্রাথমিক নাম নেওয়া হয়েছে। গৃহীত বৈজ্ঞানিক নাম, পরিবার ও পাতার গঠন সংযুক্ত উদ্ভিদতাত্ত্বিক সূত্রে মিলিয়ে দেখা হয়েছে; ঔষধি দাবি নেওয়া হয়নি।",
+    "sources": [
+      {
+        "title": "Phyllanthus emblica L. | Plants of the World Online | Kew Science",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:353838-1",
+        "scope": "Accepted scientific name and family",
+        "scopeBn": "গৃহীত বৈজ্ঞানিক নাম ও উদ্ভিদ-পরিবার"
+      },
+      {
+        "title": "Phyllanthus emblica in Flora of China @ efloras.org",
+        "url": "https://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200012600",
+        "scope": "Leaf morphology",
+        "scopeBn": "পাতার গঠন"
+      }
+    ],
+    "botanicalEvidence": "Kew accepts Phyllanthus emblica L. in Phyllanthaceae. Flora of China describes the two-ranked leaves, shape, dimensions, texture, surfaces, and narrowly revolute margins.",
+    "botanicalVerified": true,
+    "status": "Botanical name, family, and leaf traits sourced; ethnobotanical data pending",
+    "statusBn": "উদ্ভিদতাত্ত্বিক নাম, পরিবার ও পাতার বর্ণনায় সূত্র যুক্ত; লোকজ ব্যবহার যাচাই বাকি",
+    "labelProvenance": "Indian Gooseberry / Amla; original Bangla label: আমলকী"
+  },
+  {
+    "id": "arjun",
+    "nameEn": "Arjuna Tree",
+    "nameBn": "অর্জুন",
+    "latin": "Terminalia arjuna (Roxb. ex DC.) Wight & Arn.",
+    "family": "Combretaceae",
+    "image": "./assets/leaf-placeholders/arjun.svg",
+    "imageType": "placeholder",
+    "quizEligible": false,
+    "leafEn": "Leaves are usually subopposite and oblong-elliptic to somewhat suborbicular, with obtuse tips and rounded or cordate bases; they are nearly hairless above, partly pubescent beneath, and have margins entire or somewhat crenate to serrate.",
+    "leafBn": "পাতা সাধারণত উপবিপরীত; আয়তাকার-উপবৃত্তাকার থেকে প্রায় গোলাকার, অগ্রভাগ ভোঁতা এবং গোড়া গোল বা হৃদয়াকৃতি। ওপরের পৃষ্ঠ প্রায় রোমহীন, নিচে কিছু রোম থাকতে পারে; কিনারা মসৃণ থেকে হালকা খাঁজকাটা বা করাতের মতো।",
+    "folkEn": "Species-level ethnobotanical and medicinal uses have not been verified for this record. No treatment advice is provided.",
+    "folkBn": "এই নথিতে প্রজাতি-নির্দিষ্ট লোকজ বা ঔষধি ব্যবহার যাচাই করা হয়নি। কোনো চিকিৎসা-পরামর্শ দেওয়া হচ্ছে না।",
+    "compounds": [],
+    "topics": [],
+    "preparation": "Not yet curated; no recipe is offered.",
+    "preparationBn": "এখনও সংকলিত নয়; কোনো প্রস্তুতি বা রেসিপি দেওয়া হচ্ছে না।",
+    "habitat": "Species-level habitat and distribution have not been verified.",
+    "habitatBn": "প্রজাতি-নির্দিষ্ট আবাস ও বিস্তৃতির তথ্য যাচাই করা হয়নি।",
+    "globalOccurrences": [],
+    "source": "Candidate label retained from the earlier uploaded project. Accepted name, family, and leaf morphology are cross-checked against the linked botanical references; medicinal claims were not imported.",
+    "sourceBn": "আগের আপলোড করা প্রকল্প থেকে প্রাথমিক নাম নেওয়া হয়েছে। গৃহীত বৈজ্ঞানিক নাম, পরিবার ও পাতার গঠন সংযুক্ত উদ্ভিদতাত্ত্বিক সূত্রে মিলিয়ে দেখা হয়েছে; ঔষধি দাবি নেওয়া হয়নি।",
+    "sources": [
+      {
+        "title": "Terminalia arjuna (Roxb. ex DC.) Wight & Arn. | Plants of the World Online | Kew Science",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170962-1",
+        "scope": "Accepted scientific name and family",
+        "scopeBn": "গৃহীত বৈজ্ঞানিক নাম ও উদ্ভিদ-পরিবার"
+      },
+      {
+        "title": "Terminalia arjuna — Flora of Pakistan @ efloras.org",
+        "url": "http://www.efloras.org/florataxon.aspx?flora_id=5&taxon_id=242414475",
+        "scope": "Leaf morphology",
+        "scopeBn": "পাতার গঠন"
+      }
+    ],
+    "botanicalEvidence": "Kew accepts Terminalia arjuna in Combretaceae. Flora of Pakistan describes leaf arrangement, shape, apex/base, surface hairs, and margins.",
+    "botanicalVerified": true,
+    "status": "Botanical name, family, and leaf traits sourced; ethnobotanical data pending",
+    "statusBn": "উদ্ভিদতাত্ত্বিক নাম, পরিবার ও পাতার বর্ণনায় সূত্র যুক্ত; লোকজ ব্যবহার যাচাই বাকি",
+    "labelProvenance": "Arjuna Tree; original Bangla label: অর্জুন"
+  },
+  {
+    "id": "haritaki",
+    "nameEn": "Chebulic Myrobalan",
+    "nameBn": "হরিতকী",
+    "latin": "Terminalia chebula Retz.",
+    "family": "Combretaceae",
+    "image": "./assets/leaf-placeholders/haritaki.svg",
+    "imageType": "placeholder",
+    "quizEligible": false,
+    "leafEn": "Leaves are alternate or subopposite, ovate-oblong or elliptic, 7–18 cm long, shortly acuminate, with a rounded or cuneate base.",
+    "leafBn": "পাতা একান্তর বা উপবিপরীত; ডিম্বাকার-আয়তাকার বা উপবৃত্তাকার, ৭–১৮ সেমি লম্বা, অগ্রভাগ অল্প সূচালো। পাতার গোড়া গোলাকার বা কীলকাকার।",
+    "folkEn": "Species-level ethnobotanical and medicinal uses have not been verified for this record. No treatment advice is provided.",
+    "folkBn": "এই নথিতে প্রজাতি-নির্দিষ্ট লোকজ বা ঔষধি ব্যবহার যাচাই করা হয়নি। কোনো চিকিৎসা-পরামর্শ দেওয়া হচ্ছে না।",
+    "compounds": [],
+    "topics": [],
+    "preparation": "Not yet curated; no recipe is offered.",
+    "preparationBn": "এখনও সংকলিত নয়; কোনো প্রস্তুতি বা রেসিপি দেওয়া হচ্ছে না।",
+    "habitat": "Species-level habitat and distribution have not been verified.",
+    "habitatBn": "প্রজাতি-নির্দিষ্ট আবাস ও বিস্তৃতির তথ্য যাচাই করা হয়নি।",
+    "globalOccurrences": [],
+    "source": "Candidate label retained from the earlier uploaded project. Accepted name, family, and leaf morphology are cross-checked against the linked botanical references; medicinal claims were not imported.",
+    "sourceBn": "আগের আপলোড করা প্রকল্প থেকে প্রাথমিক নাম নেওয়া হয়েছে। গৃহীত বৈজ্ঞানিক নাম, পরিবার ও পাতার গঠন সংযুক্ত উদ্ভিদতাত্ত্বিক সূত্রে মিলিয়ে দেখা হয়েছে; ঔষধি দাবি নেওয়া হয়নি।",
+    "sources": [
+      {
+        "title": "Terminalia chebula Retz. | Plants of the World Online | Kew Science",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171037-1",
+        "scope": "Accepted scientific name and family",
+        "scopeBn": "গৃহীত বৈজ্ঞানিক নাম ও উদ্ভিদ-পরিবার"
+      },
+      {
+        "title": "Terminalia CHEBULA Retz. | Bangladesh Medicinal Plants database",
+        "url": "https://www.mpbd.cu.ac.bd/details.php?id=197",
+        "scope": "Leaf morphology",
+        "scopeBn": "পাতার গঠন"
+      }
+    ],
+    "botanicalEvidence": "Kew accepts Terminalia chebula Retz. in Combretaceae. The Bangladesh Medicinal Plants database describes its leaf arrangement, shape, length, apex, and base.",
+    "botanicalVerified": true,
+    "status": "Botanical name, family, and leaf traits sourced; ethnobotanical data pending",
+    "statusBn": "উদ্ভিদতাত্ত্বিক নাম, পরিবার ও পাতার বর্ণনায় সূত্র যুক্ত; লোকজ ব্যবহার যাচাই বাকি",
+    "labelProvenance": "Chebulic Myrobalan; original Bangla label: হরিতকী"
+  },
+  {
+    "id": "bohera",
+    "nameEn": "Belleric Myrobalan",
+    "nameBn": "বহেড়া",
+    "latin": "Terminalia bellirica (Gaertn.) Roxb.",
+    "family": "Combretaceae",
+    "image": "./assets/leaf-placeholders/bohera.svg",
+    "imageType": "placeholder",
+    "quizEligible": false,
+    "leafEn": "Leaves are alternate or clustered at branch ends, elliptic to elliptic-obovate, entire-margined, puberulous when young and glabrous at maturity.",
+    "leafBn": "পাতা একান্তরভাবে বা শাখার আগায় গুচ্ছবদ্ধ থাকে; উপবৃত্তাকার থেকে উল্টো-ডিম্বাকার, কিনারা মসৃণ। কচি পাতায় সূক্ষ্ম রোম থাকে, পরিণত পাতায় তা প্রায় লোপ পায়।",
+    "folkEn": "Species-level ethnobotanical and medicinal uses have not been verified for this record. No treatment advice is provided.",
+    "folkBn": "এই নথিতে প্রজাতি-নির্দিষ্ট লোকজ বা ঔষধি ব্যবহার যাচাই করা হয়নি। কোনো চিকিৎসা-পরামর্শ দেওয়া হচ্ছে না।",
+    "compounds": [],
+    "topics": [],
+    "preparation": "Not yet curated; no recipe is offered.",
+    "preparationBn": "এখনও সংকলিত নয়; কোনো প্রস্তুতি বা রেসিপি দেওয়া হচ্ছে না।",
+    "habitat": "Species-level habitat and distribution have not been verified.",
+    "habitatBn": "প্রজাতি-নির্দিষ্ট আবাস ও বিস্তৃতির তথ্য যাচাই করা হয়নি।",
+    "globalOccurrences": [],
+    "source": "Candidate label retained from the earlier uploaded project. Accepted name, family, and leaf morphology are cross-checked against the linked botanical references; medicinal claims were not imported.",
+    "sourceBn": "আগের আপলোড করা প্রকল্প থেকে প্রাথমিক নাম নেওয়া হয়েছে। গৃহীত বৈজ্ঞানিক নাম, পরিবার ও পাতার গঠন সংযুক্ত উদ্ভিদতাত্ত্বিক সূত্রে মিলিয়ে দেখা হয়েছে; ঔষধি দাবি নেওয়া হয়নি।",
+    "sources": [
+      {
+        "title": "Terminalia bellirica (Gaertn.) Roxb. | Plants of the World Online | Kew Science",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170982-1",
+        "scope": "Accepted scientific name and family",
+        "scopeBn": "গৃহীত বৈজ্ঞানিক নাম ও উদ্ভিদ-পরিবার"
+      },
+      {
+        "title": "Terminalia bellirica in Flora of Pakistan @ efloras.org",
+        "url": "http://www.efloras.org/florataxon.aspx?flora_id=5&taxon_id=200014745",
+        "scope": "Leaf morphology",
+        "scopeBn": "পাতার গঠন"
+      }
+    ],
+    "botanicalEvidence": "Kew accepts Terminalia bellirica in Combretaceae. Flora of Pakistan describes its leaf arrangement, shape, entire margins, and change in hairiness as leaves mature.",
+    "botanicalVerified": true,
+    "status": "Botanical name, family, and leaf traits sourced; ethnobotanical data pending",
+    "statusBn": "উদ্ভিদতাত্ত্বিক নাম, পরিবার ও পাতার বর্ণনায় সূত্র যুক্ত; লোকজ ব্যবহার যাচাই বাকি",
+    "labelProvenance": "Belleric Myrobalan; original Bangla label: বহেড়া"
+  },
+  {
+    "id": "brahmi",
+    "nameEn": "Water Hyssop / Brahmi",
+    "nameBn": "ব্রাহ্মী শাক",
+    "latin": "Bacopa monnieri (L.) Wettst.",
+    "family": "Plantaginaceae",
+    "image": "./assets/leaf-placeholders/brahmi.svg",
+    "imageType": "placeholder",
+    "quizEligible": false,
+    "leafEn": "Leaves are sessile and oblong-oblanceolate, 0.8–2 cm long by 3–6 mm wide, with entire or rarely toothed margins and a rounded apex.",
+    "leafBn": "পাতা বৃন্তহীন ও আয়তাকার-উল্টো ল্যান্সাকৃতি; ০.৮–২ সেমি লম্বা এবং ৩–৬ মিমি চওড়া। কিনারা সাধারণত মসৃণ, কদাচিৎ দন্তুর; অগ্রভাগ গোলাকার।",
+    "folkEn": "Species-level ethnobotanical and medicinal uses have not been verified for this record. No treatment advice is provided.",
+    "folkBn": "এই নথিতে প্রজাতি-নির্দিষ্ট লোকজ বা ঔষধি ব্যবহার যাচাই করা হয়নি। কোনো চিকিৎসা-পরামর্শ দেওয়া হচ্ছে না।",
+    "compounds": [],
+    "topics": [],
+    "preparation": "Not yet curated; no recipe is offered.",
+    "preparationBn": "এখনও সংকলিত নয়; কোনো প্রস্তুতি বা রেসিপি দেওয়া হচ্ছে না।",
+    "habitat": "Species-level habitat and distribution have not been verified.",
+    "habitatBn": "প্রজাতি-নির্দিষ্ট আবাস ও বিস্তৃতির তথ্য যাচাই করা হয়নি।",
+    "globalOccurrences": [],
+    "source": "Candidate label retained from the earlier uploaded project. Accepted name, family, and leaf morphology are cross-checked against the linked botanical references; medicinal claims were not imported.",
+    "sourceBn": "আগের আপলোড করা প্রকল্প থেকে প্রাথমিক নাম নেওয়া হয়েছে। গৃহীত বৈজ্ঞানিক নাম, পরিবার ও পাতার গঠন সংযুক্ত উদ্ভিদতাত্ত্বিক সূত্রে মিলিয়ে দেখা হয়েছে; ঔষধি দাবি নেওয়া হয়নি।",
+    "sources": [
+      {
+        "title": "Bacopa monnieri (L.) Wettst. | Plants of the World Online | Kew Science",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1072674-2",
+        "scope": "Accepted scientific name and family",
+        "scopeBn": "গৃহীত বৈজ্ঞানিক নাম ও উদ্ভিদ-পরিবার"
+      },
+      {
+        "title": "Bacopa monnieri in Flora of China @ efloras.org",
+        "url": "http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200020622",
+        "scope": "Leaf morphology",
+        "scopeBn": "পাতার গঠন"
+      }
+    ],
+    "botanicalEvidence": "Kew accepts Bacopa monnieri in Plantaginaceae. Flora of China describes the sessile leaf form, dimensions, margins, and rounded apex.",
+    "botanicalVerified": true,
+    "status": "Botanical name, family, and leaf traits sourced; ethnobotanical data pending",
+    "statusBn": "উদ্ভিদতাত্ত্বিক নাম, পরিবার ও পাতার বর্ণনায় সূত্র যুক্ত; লোকজ ব্যবহার যাচাই বাকি",
+    "labelProvenance": "Water Hyssop / Brahmi; original Bangla label: ব্রাহ্মী শাক"
+  },
+  {
+    "id": "nayantara",
+    "nameEn": "Madagascar Periwinkle",
+    "nameBn": "নয়নতারা",
+    "latin": "Catharanthus roseus (L.) G.Don",
+    "family": "Apocynaceae",
+    "image": "./assets/leaf-placeholders/nayantara.svg",
+    "imageType": "placeholder",
+    "quizEligible": false,
+    "leafEn": "Leaves are obovate or elliptic, 2.5–9 × 1–3.5 cm, herbaceous, with a minutely apiculate apex and 7–11 pairs of lateral veins.",
+    "leafBn": "পাতা উল্টো-ডিম্বাকার বা উপবৃত্তাকার, ২.৫–৯ × ১–৩.৫ সেমি; পাতার প্রকৃতি কোমল। অগ্রভাগে ক্ষুদ্র সূচালো অংশ থাকে এবং ৭–১১ জোড়া পার্শ্বশিরা দেখা যায়।",
+    "folkEn": "Species-level ethnobotanical and medicinal uses have not been verified for this record. No treatment advice is provided.",
+    "folkBn": "এই নথিতে প্রজাতি-নির্দিষ্ট লোকজ বা ঔষধি ব্যবহার যাচাই করা হয়নি। কোনো চিকিৎসা-পরামর্শ দেওয়া হচ্ছে না।",
+    "compounds": [],
+    "topics": [],
+    "preparation": "Not yet curated; no recipe is offered.",
+    "preparationBn": "এখনও সংকলিত নয়; কোনো প্রস্তুতি বা রেসিপি দেওয়া হচ্ছে না।",
+    "habitat": "Species-level habitat and distribution have not been verified.",
+    "habitatBn": "প্রজাতি-নির্দিষ্ট আবাস ও বিস্তৃতির তথ্য যাচাই করা হয়নি।",
+    "globalOccurrences": [],
+    "source": "Candidate label retained from the earlier uploaded project. Accepted name, family, and leaf morphology are cross-checked against the linked botanical references; medicinal claims were not imported.",
+    "sourceBn": "আগের আপলোড করা প্রকল্প থেকে প্রাথমিক নাম নেওয়া হয়েছে। গৃহীত বৈজ্ঞানিক নাম, পরিবার ও পাতার গঠন সংযুক্ত উদ্ভিদতাত্ত্বিক সূত্রে মিলিয়ে দেখা হয়েছে; ঔষধি দাবি নেওয়া হয়নি।",
+    "sources": [
+      {
+        "title": "Catharanthus roseus (L.) G.Don | Plants of the World Online | Kew Science",
+        "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77880-1/general-information",
+        "scope": "Accepted scientific name and family",
+        "scopeBn": "গৃহীত বৈজ্ঞানিক নাম ও উদ্ভিদ-পরিবার"
+      },
+      {
+        "title": "Catharanthus roseus in Flora of China @ efloras.org",
+        "url": "http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200018366",
+        "scope": "Leaf morphology",
+        "scopeBn": "পাতার গঠন"
+      }
+    ],
+    "botanicalEvidence": "Kew accepts Catharanthus roseus in Apocynaceae. Flora of China describes its leaf shape, size, apex, and lateral veins.",
+    "botanicalVerified": true,
+    "status": "Botanical name, family, and leaf traits sourced; ethnobotanical data pending",
+    "statusBn": "উদ্ভিদতাত্ত্বিক নাম, পরিবার ও পাতার বর্ণনায় সূত্র যুক্ত; লোকজ ব্যবহার যাচাই বাকি",
+    "labelProvenance": "Madagascar Periwinkle; original Bangla label: নয়নতারা"
   }
 ]
